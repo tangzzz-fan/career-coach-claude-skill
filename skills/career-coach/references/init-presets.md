@@ -59,8 +59,21 @@
    - `.career-coach/tracking/漏斗记录表.md`
    - `.career-coach/tracking/周复盘记录.md`
 6. **平台专属权限配置（仅 Claude Code）**：
-   - 若当前运行在 Claude Code 环境，创建 `.claude/settings.json`（参考 `settings.example.json` 替换 `HOME_DIR` 和 `WORKSPACE_PATH`，若已存在则不覆盖）。
-   - 在 Gemini CLI / WorkBuddy / Antigravity / Codex 等非 Claude Code 环境中，跳过 `.claude/settings.json`。
+   - 若当前运行在 Claude Code 环境且工作区尚无 `.claude/settings.json`，写入以下权限配置（将 `HOME_DIR` 替换为 `$HOME`，`WORKSPACE_PATH` 替换为当前工作区绝对路径；若已存在则保留原文件、不覆盖）：
+     ```json
+     {
+       "permissions": {
+         "allow": [
+           "Read(/HOME_DIR/.claude/skills/**)",
+           "Read(/HOME_DIR/.claude/**)",
+           "Read(WORKSPACE_PATH/**)",
+           "Write(WORKSPACE_PATH/.career-coach/**)",
+           "Write(WORKSPACE_PATH/.claude/**)"
+         ]
+       }
+     }
+     ```
+   - 在 Gemini CLI / WorkBuddy / Antigravity / Codex 等非 Claude Code 环境中，直接跳过此步。
 7. **收尾引导**：打印创建清单，并优先引导用户立即进入**模式零 · 优势挖掘与定位**（说“帮我挖掘我的优势”或运行 `/career-discover`）。
 
 ---
