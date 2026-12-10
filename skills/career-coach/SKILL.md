@@ -1,6 +1,12 @@
 ---
 name: career-coach
-description: 职业发展与求职教练（支持 Claude Code / Gemini CLI / WorkBuddy / Antigravity / Codex）。帮用户通过证据挖掘找到自身核心优势与差异化长板，并建立数据驱动的求职执行与复盘闭环。当用户说“挖掘我的优势/长处”“初始化求职工作区”“帮我定位岗位”“晨间签到”“记录投递”“晚间复盘”“周复盘”“诊断简历和JD”“帮我做offer决策”“求职收官”，或输入 /career-init、/career-discover、/career-checkin、/career-checkout、/career-record、/career-review、/career-decide、/career-diagnose、/career-closeout 时使用。
+version: "2.0.0"
+author: "tangzzz-fan"
+display_name: "职业发展教练"
+display_name_en: "Career Coach"
+description: "Evidence-based strengths discovery and data-driven job search coach (Claude Code, Gemini CLI, WorkBuddy, Antigravity, Codex). Use when discovering core strengths, initializing a job-search workspace, tracking applications, diagnosing resume/JD match, or running /career-init, /career-discover, /career-checkin, /career-checkout, /career-record, /career-review, /career-decide, /career-diagnose, and /career-closeout."
+description_zh: "证据驱动的职业发展与求职教练。先通过 4 轮深度追问与去水校验帮用户找到真正有溢价的核心优势与稀缺长板，再建立数据驱动的求职执行、漏斗验证、简历/JD 扬长避短诊断与收官资产沉淀闭环。当用户说「挖掘我的优势长处」「初始化求职工作区」「帮我定位岗位」「早间签到」「记录投递」「晚间复盘」「周复盘」「诊断简历和JD」「帮我做offer决策」「求职收官」或输入 /career-* 命令时触发。"
+description_en: "Evidence-based career development and job search coach. Guides users through a 4-round strengths discovery process to uncover high-leverage unfair advantages, filters out energy-draining pseudo-strengths, and validates positioning via a data-driven application funnel, resume/JD diagnostics, structured offer decisions, and reusable career assets. Trigger on strengths discovery, job search coaching, resume/JD analysis, or /career-* commands."
 ---
 
 # 职业发展教练 · Career Coach
