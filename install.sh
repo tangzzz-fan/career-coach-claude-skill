@@ -124,7 +124,7 @@ if [[ "$AUTO_DETECT" == true ]]; then
 fi
 
 echo "═════════════════════════════════════════════"
-echo "  Career Coach v2.0.0 安装开始"
+echo "  Career Coach v2.0.1 安装开始"
 echo "═════════════════════════════════════════════"
 
 for t in "${TARGETS[@]}"; do

@@ -1,6 +1,6 @@
 ---
 name: career-coach
-version: "2.0.0"
+version: "2.0.1"
 author: "tangzzz-fan"
 display_name: "职业发展教练"
 display_name_en: "Career Coach"

@@ -8,12 +8,12 @@
 ### 1. 安装（按你使用的客户端任选一种）
 
 #### 方式 A：腾讯云 WorkBuddy（最简单，图形界面直传 `.zip`）
-1. 下载或运行 `./scripts/package.sh` 生成 `dist/career-coach-skill-v2.0.0.zip`（**切勿解压**）
+1. 下载或运行 `./scripts/package.sh` 生成 `dist/career-coach-skill-v2.0.1.zip`（**切勿解压**）
 2. 打开 WorkBuddy → 左侧「技能」→「添加技能 / 上传技能包」→ 选择该 `.zip` 即可
 3. 也可通过命令行安装：`./install.sh --workbuddy`（或 Windows 手动解压到 `%APPDATA%\WorkBuddy\skills\`）
 
 #### 方式 B：一键脚本安装（Claude Code / Gemini CLI / WorkBuddy / Antigravity / Codex）
-下载 `dist/career-coach-cli-bundle-v2.0.0.zip` 解压（或克隆本仓库）后执行：
+下载 `dist/career-coach-cli-bundle-v2.0.1.zip` 解压（或克隆本仓库）后执行：
 
 ```bash
 ./install.sh                  # 自动检测本机已安装的客户端并安装
@@ -158,7 +158,7 @@ JD-02-腾讯.md
 |------|--------|------------------|----------|
 | **Claude Code CLI** | 原生完整支持 | `./install.sh --claude` 或 `--plugin-dir` | `/career-*` 斜杠命令 + 自然语言 |
 | **Gemini CLI** | 原生完整支持 | `./install.sh --gemini`（自动生成 `.toml` 命令） | `/career-*` 斜杠命令 + 自然语言 |
-| **腾讯云 WorkBuddy** | 原生完整支持 | 界面直接上传 `career-coach-skill-v2.0.0.zip` 或 `./install.sh --workbuddy` | 自然语言触发（全模式覆盖） |
+| **腾讯云 WorkBuddy** | 原生完整支持 | 界面直接上传 `career-coach-skill-v2.0.1.zip` 或 `./install.sh --workbuddy` | 自然语言触发（全模式覆盖） |
 | **Antigravity** | 原生完整支持 | `./install.sh --antigravity` | 自然语言触发（全模式覆盖） |
 | **Codex / Agent Skills 标准** | 原生支持 | `./install.sh --codex` 或导入纯 Skill `.zip` | 自然语言触发（全模式覆盖） |
 
@@ -167,12 +167,12 @@ JD-02-腾讯.md
 运行仓库自带的打包脚本（已启用 UTF-8 文件名标记，Windows / macOS / Linux 解压中文均不乱码）：
 
 ```bash
-./scripts/package.sh 2.0.0
+./scripts/package.sh 2.0.1
 ```
 
 会在 `dist/` 生成两份发行包：
-1. `dist/career-coach-skill-v2.0.0.zip` — **通用纯 Skill 包**（发给 WorkBuddy 用户界面直传，或导入其他支持 Agent Skills 的客户端）
-2. `dist/career-coach-cli-bundle-v2.0.0.zip` — **全功能多平台 CLI 安装包**（含 `install.sh`、`uninstall.sh`、Claude `.md` 命令、预编译 Gemini `.toml` 命令及 `.claude-plugin/plugin.json`）
+1. `dist/career-coach-skill-v2.0.1.zip` — **通用纯 Skill 包**（发给 WorkBuddy 用户界面直传，或导入其他支持 Agent Skills 的客户端）
+2. `dist/career-coach-cli-bundle-v2.0.1.zip` — **全功能多平台 CLI 安装包**（含 `install.sh`、`uninstall.sh`、Claude `.md` 命令、预编译 Gemini `.toml` 命令及 `.claude-plugin/plugin.json`）
 
 ## 说明
 
