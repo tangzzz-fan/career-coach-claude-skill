@@ -1,8 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Read(//Users/YOUR_USERNAME/.claude/skills/**)",
-      "Read(//Users/YOUR_USERNAME/.claude/**)",
+      "Read(/HOME_DIR/.claude/skills/**)",
+      "Read(/HOME_DIR/.claude/**)",
       "Read(WORKSPACE_PATH/**)",
       "Write(WORKSPACE_PATH/.career-coach/**)",
       "Write(WORKSPACE_PATH/.claude/**)",

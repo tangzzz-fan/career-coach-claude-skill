@@ -12,9 +12,9 @@ Read state only from:
 
 **Your task**:
 1. Read `.career-coach/tracking/每日状态.md` and `.career-coach/tracking/漏斗记录表.md`
-2. Check execution continuity — any missed days? 3+ days gap → trigger interruption alarm
+2. Check execution continuity against the user's G5 interruption rule in `每日状态.md` (3+ days for full-time / 5+ days for employed → trigger interruption alarm)
 3. Record today's 3 things (from $ARGUMENTS, or ask if not provided)
-4. Remind of current phase focus (W1 resume de-watering, W2 ammo+algo, etc.)
+4. Remind of current phase focus from `每日状态.md` (W1 strengths & resume de-watering, W2 stories & role-specific prep, etc.)
 5. Report current week funnel progress vs thresholds
 6. Print the morning briefing and close with "开始执行"
 
