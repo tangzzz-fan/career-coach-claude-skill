@@ -164,11 +164,14 @@ JD-02-腾讯.md
 
 ### 自己打包发给别人
 
-运行仓库自带的打包脚本（已启用 UTF-8 文件名标记，Windows / macOS / Linux 解压中文均不乱码）：
+运行仓库自带的校验与打包脚本（自动从 `SKILL.md` 读取版本号，打包前先通过 WorkBuddy & 自包含规范校验，并启用 UTF-8 文件名标记确保 Windows / macOS / Linux 解压中文不乱码）：
 
 ```bash
-./scripts/package.sh 2.0.1
+python3 scripts/lint-skill.py   # 单独运行发布前体检（可选）
+./scripts/package.sh            # 自动校验并生成全部发行包（支持 --skill-only）
 ```
+
+> 完整的 WorkBuddy 元数据要求、自包含检查清单与多平台适配规范见 [skill-spec.md](docs/skill-spec.md)。
 
 会在 `dist/` 生成两份发行包：
 1. `dist/career-coach-skill-v2.0.1.zip` — **通用纯 Skill 包**（发给 WorkBuddy 用户界面直传，或导入其他支持 Agent Skills 的客户端）

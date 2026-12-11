@@ -123,8 +123,11 @@ if [[ "$AUTO_DETECT" == true ]]; then
   fi
 fi
 
+SKILL_VERSION="$(sed -n 's/^version:[[:space:]]*"\{0,1\}\([^"'"'"']*\)"\{0,1\}[[:space:]]*$/\1/p' "$SKILL_SRC/SKILL.md" | head -n 1)"
+SKILL_VERSION="${SKILL_VERSION:-dev}"
+
 echo "═════════════════════════════════════════════"
-echo "  Career Coach v2.0.1 安装开始"
+echo "  Career Coach v${SKILL_VERSION} 安装开始"
 echo "═════════════════════════════════════════════"
 
 for t in "${TARGETS[@]}"; do
